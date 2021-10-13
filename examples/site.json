@@ -1,0 +1,7 @@
+{
+  "title": "MiniCMS Demo Site",
+  "content_dir": "examples/content",
+  "output_dir": "examples/public",
+  "base_url": "/"
+}
+
