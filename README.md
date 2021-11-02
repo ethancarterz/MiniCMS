@@ -1,6 +1,6 @@
 # MiniCMS
 
-MiniCMS is a tiny file‑based content management system aimed at solo hackers
+MiniCMS is a tiny file-based content management system aimed at solo hackers
 who want to keep a couple of pages or a small blog without a database.
 
 The idea is:
@@ -31,5 +31,17 @@ complete.
 - `scripts/` — helper utilities used during development.
 - `tests/` — basic tests and smoke checks.
 
-Everything is written in Python and kept deliberately dependency‑light.
+Everything is written in Python and kept deliberately dependency-light.
 
+## Quick start
+
+- Create a `site.json` similar to the one under `examples/`.
+- Put a couple of markdown files under your chosen `content_dir`.
+- Run the CLI:
+
+```bash
+python -m minicms.cli --config site.json
+```
+
+Rendered HTML files will appear under `output_dir`. The HTML output is very
+small on purpose and is easy to extend by hand if needed.
