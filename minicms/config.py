@@ -25,5 +25,10 @@ def load_site_config(path: str | Path) -> Dict[str, Any]:
         missing_str = ", ".join(missing)
         raise ValueError(f"Missing required config keys: {missing_str}")
 
-    return data
+    # Normalise a couple of common path-like values to strings so that
+    # callers can freely pass them into `Path` later on.
+    for key in ("content_dir", "output_dir"):
+        if key in data:
+            data[key] = str(data[key])
 
+    return data
