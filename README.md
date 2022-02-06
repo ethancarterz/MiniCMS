@@ -33,6 +33,11 @@ complete.
 
 Everything is written in Python and kept deliberately dependency-light.
 
+## Notes
+
+This is a small side project that I tweak now and then. The goal is to keep
+the features modest and the code readable rather than turn it into a full CMS.
+
 ## Quick start
 
 - Create a `site.json` similar to the one under `examples/`.
